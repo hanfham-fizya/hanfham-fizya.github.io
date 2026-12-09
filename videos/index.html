@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>فيديوهات هنفهم فيزياء | مستر عبدالله قنديل</title>
+<link rel="manifest" href="../manifest.json">
+<meta name="theme-color" content="#1d4e89">
+<link rel="apple-touch-icon" href="../icons/icon-192.png">
+
+<link rel="stylesheet" href="../fonts.css">
+<style>
+:root{--brand:#1d4e89;--brand2:#2f6bb0;--bg:#f4f7fb;--ink:#1b2a41;--tint:#e3ecf7;--accent:#0f7b57}
+body{margin:0;font-family:'Cairo',Tahoma,Arial,sans-serif;font-weight:700;font-size:19px;background:var(--bg);color:var(--ink)}
+header{background:var(--brand);color:#fff;padding:28px 16px;text-align:center}
+header h1{margin:0 0 6px;font-size:32px;font-weight:900}
+header p{margin:0;opacity:.92;line-height:1.5}
+.ph{margin-top:10px;font-size:18px;letter-spacing:.5px;direction:ltr;unicode-bidi:embed}
+.acts{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.pill{background:#ffffff1f;border:1px solid #ffffff55;color:#fff;text-decoration:none;border-radius:999px;padding:7px 14px;font-size:15px;font-weight:900}
+.pill.on{background:#fff;color:var(--brand)}
+main{max-width:760px;margin:0 auto;padding:16px}
+h2{margin:24px 0 10px;font-size:23px;font-weight:900}
+h2.sec{font-size:24px;color:var(--brand);padding:8px 12px;background:var(--tint);border-radius:10px;text-align:center;margin:26px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.grid2{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.c{display:block;background:#fff;border-radius:10px;padding:14px;text-decoration:none;color:var(--brand);font-weight:900;box-shadow:0 1px 4px #0002}
+.c small{display:block;color:#667;font-weight:700;margin-top:4px;font-size:14px}
+.c.big{background:var(--brand);color:#fff}.c.big small{color:#dfe8f5}
+.gsel{display:block;width:100%;box-sizing:border-box;font-family:inherit;font-weight:900;font-size:18px;padding:12px;border:1px solid #b9c8da;border-radius:10px;background:#fff;color:var(--brand);margin-bottom:10px}
+.me{width:130px;height:130px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 2px 8px #0005;margin-bottom:10px;background:#fff3}
+.me.ph-txt{display:flex;align-items:center;justify-content:center;font-family:'Hamdeen Bold',Cairo,sans-serif;font-size:44px;color:#fff;margin:0 auto 10px;background:#ffffff2e}
+.more{margin-top:12px}
+.more summary{cursor:pointer;list-style:none;text-align:center;background:var(--brand);color:#fff;border-radius:10px;padding:12px;font-weight:900}
+.more summary::-webkit-details-marker{display:none}
+.more summary::after{content:" ▾"}.more[open] summary::after{content:" ▴"}
+.gp{position:fixed;inset:0;background:var(--bg);overflow:auto;z-index:9;display:none}
+.gp .in{max-width:760px;margin:0 auto;padding:16px}
+.gp h3{margin:16px 0 8px;font-size:18px;font-weight:900}
+.gp .bk{background:none;border:0;font:inherit;color:var(--brand);font-weight:900;padding:8px 0;cursor:pointer;font-size:18px}
+.gp .c.f{font-size:16px;padding:12px 14px;word-break:break-word}
+.gp .c.f .tt{display:block;margin-bottom:6px}
+.gp .na{color:#99a;font-size:15px;margin:0}
+.rq{display:inline-block;background:var(--tint);color:var(--brand);border-radius:999px;padding:1px 9px;font-size:.78em;font-weight:700}
+.demo{display:inline-block;background:#fff3cd;color:#7a5b00;border:1px solid #e0c26a;border-radius:999px;padding:1px 9px;font-size:.76em;font-weight:700}
+.note{font-size:15px;color:#667;margin:14px 0 8px}
+.note.perm{font-size:16px;color:#7a5b00;background:#fff3cd;border:1px solid #e0c26a;border-radius:8px;padding:10px 12px}
+.btns{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.btns a{flex:1 1 auto;text-align:center;text-decoration:none;background:var(--brand);color:#fff;border-radius:7px;padding:9px 10px;font-size:15px;font-weight:900}
+.btns a.alt{background:var(--accent)}
+.bk{display:block;text-align:center;text-decoration:none;padding:12px;margin-top:18px;font-size:18px;font-weight:900;background:var(--brand);color:#fff;border-radius:8px}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 14px}
+.chip{font-family:inherit;font-weight:900;font-size:15px;padding:8px 16px;border-radius:999px;border:1px solid var(--brand);background:#fff;color:var(--brand);cursor:pointer}
+.chip.on{background:var(--brand);color:#fff}
+.vcard{display:block;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 4px #0002;text-decoration:none;color:var(--ink);cursor:pointer;border:0;padding:0;text-align:start;font-family:inherit;width:100%}
+.vthumb{position:relative;aspect-ratio:16/9;background:var(--tint);display:flex;align-items:center;justify-content:center}
+.vthumb img{width:100%;height:100%;object-fit:cover;display:block}
+.vplay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.vplay span{width:54px;height:54px;border-radius:50%;background:#000000a8;display:flex;align-items:center;justify-content:center;color:#fff;font-size:20px;padding-inline-start:4px}
+.vtitle{padding:10px 12px;font-size:15px;font-weight:900;line-height:1.6;color:var(--brand)}
+.vdate{padding:0 12px 10px;font-size:13px;color:#778}
+.lb{position:fixed;inset:0;background:#000d;display:none;align-items:center;justify-content:center;z-index:20;padding:16px}
+.lb .lbin{width:100%;max-width:760px;position:relative}
+.lb iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:12px;background:#000;display:block}
+.lb .x{position:absolute;top:-42px;inset-inline-end:0;background:none;border:0;color:#fff;font-size:28px;cursor:pointer}
+footer{text-align:center;color:#667;font-size:12px;padding:20px}
+</style></head>
+<body>
+<header><h1>هنفهم فيزياء</h1><p>شرح الفيزياء بالفيديو — من القناة</p></header>
+<main>
+<p class="note">كل فيديوهات القناة في مكان واحد، والتشغيل جوه الصفحة.</p>
+<div class="chips"><button class="chip on" data-f="all" onclick="vfilter(this)">الكل</button><button class="chip" data-f="bacc" onclick="vfilter(this)">تانية بكالوريا</button></div>
+<div class="vgrid"><button class="vcard" data-g="bacc" onclick="lbOpen('_-890cBD-vs')"><div class="vthumb"><img src="../assets/thumbs/_-890cBD-vs.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/_-890cBD-vs/mqdefault.jpg'" alt="" loading="lazy"><div class="vplay"><span>▶</span></div></div><div class="vtitle">ليه الماء مش بيقع؟ الحركة الدائرية الرأسية | الدرس 1-11 (2/8) | فيزياء تانية بكالوريا</div><div class="vdate">2026-12-08</div></button>
+<button class="vcard" data-g="bacc" onclick="lbOpen('E5qqtAYbmDY')"><div class="vthumb"><img src="../assets/thumbs/E5qqtAYbmDY.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/E5qqtAYbmDY/mqdefault.jpg'" alt="" loading="lazy"><div class="vplay"><span>▶</span></div></div><div class="vtitle">الشد عند القمة وعند القاع: T + mg = mv²/r | الدرس 1-11 (3/8) | فيزياء تانية بكالوريا</div><div class="vdate">2026-12-08</div></button>
+<button class="vcard" data-g="bacc" onclick="lbOpen('H6Scd3Ka1gs')"><div class="vthumb"><img src="../assets/thumbs/H6Scd3Ka1gs.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/H6Scd3Ka1gs/mqdefault.jpg'" alt="" loading="lazy"><div class="vplay"><span>▶</span></div></div><div class="vtitle">البندول المخروطي: السرعة والزمن الدوري | الدرس 1-11 (7/8) | فيزياء تانية بكالوريا</div><div class="vdate">2026-12-08</div></button>
+<button class="vcard" data-g="bacc" onclick="lbOpen('mch5ANlaF8Y')"><div class="vthumb"><img src="../assets/thumbs/mch5ANlaF8Y.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/mch5ANlaF8Y/mqdefault.jpg'" alt="" loading="lazy"><div class="vplay"><span>▶</span></div></div><div class="vtitle">البندول المخروطي: T sinθ = m v²/r | الدرس 1-11 (6/8) | فيزياء تانية بكالوريا</div><div class="vdate">2026-12-08</div></button>
+<button class="vcard" data-g="bacc" onclick="lbOpen('K_ZzSZpcsJY')"><div class="vthumb"><img src="../assets/thumbs/K_ZzSZpcsJY.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/K_ZzSZpcsJY/mqdefault.jpg'" alt="" loading="lazy"><div class="vplay"><span>▶</span></div></div><div class="vtitle">حل تمارين البندول المخروطي | الدرس 1-11 (8/8) | فيزياء تانية بكالوريا</div><div class="vdate">2026-12-08</div></button>
+<button class="vcard" data-g="bacc" onclick="lbOpen('xpQAeqni6L0')"><div class="vthumb"><img src="../assets/thumbs/xpQAeqni6L0.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/xpQAeqni6L0/mqdefault.jpg'" alt="" loading="lazy"><div class="vplay"><span>▶</span></div></div><div class="vtitle">جرّب بنفسك: الشد وحفظ الطاقة في الدائرة الرأسية | الدرس 1-11 (5/8) | فيزياء تانية بكالوريا</div><div class="vdate">2026-12-08</div></button>
+<button class="vcard" data-g="bacc" onclick="lbOpen('l3geG6qU6BE')"><div class="vthumb"><img src="../assets/thumbs/l3geG6qU6BE.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/l3geG6qU6BE/mqdefault.jpg'" alt="" loading="lazy"><div class="vplay"><span>▶</span></div></div><div class="vtitle">أقل سرعة عند القمة: الحالة الحرجة | الدرس 1-11 (4/8) | فيزياء تانية بكالوريا</div><div class="vdate">2026-12-08</div></button>
+<button class="vcard" data-g="bacc" onclick="lbOpen('eNbM1_LVPXw')"><div class="vthumb"><img src="../assets/thumbs/eNbM1_LVPXw.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/eNbM1_LVPXw/mqdefault.jpg'" alt="" loading="lazy"><div class="vplay"><span>▶</span></div></div><div class="vtitle">الدلو والماء: أقل سرعة عند أعلى نقطة؟ | الدرس 1-11 (1/8) | فيزياء تانية بكالوريا</div><div class="vdate">2026-12-08</div></button>
+<button class="vcard" data-g="bacc" onclick="lbOpen('D6XPHBFEXPs')"><div class="vthumb"><img src="../assets/thumbs/D6XPHBFEXPs.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/D6XPHBFEXPs/mqdefault.jpg'" alt="" loading="lazy"><div class="vplay"><span>▶</span></div></div><div class="vtitle">مثال محلول: r = 0.20 m و T = 0.50 s | الدرس 1-10 (5/8) | فيزياء تانية بكالوريا</div><div class="vdate">2026-12-07</div></button>
+<button class="vcard" data-g="bacc" onclick="lbOpen('KxlOni2ypqg')"><div class="vthumb"><img src="../assets/thumbs/KxlOni2ypqg.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/KxlOni2ypqg/mqdefault.jpg'" alt="" loading="lazy"><div class="vplay"><span>▶</span></div></div><div class="vtitle">العجلة المركزية: ac = v²/r | الدرس 1-10 (4/8) | فيزياء تانية بكالوريا</div><div class="vdate">2026-12-07</div></button>
+<button class="vcard" data-g="bacc" onclick="lbOpen('dnK5sw2k2mY')"><div class="vthumb"><img src="../assets/thumbs/dnK5sw2k2mY.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/dnK5sw2k2mY/mqdefault.jpg'" alt="" loading="lazy"><div class="vplay"><span>▶</span></div></div><div class="vtitle">حل تمارين الحركة الدائرية: السرعة والزنبرك | الدرس 1-10 (7/8) | فيزياء تانية بكالوريا</div><div class="vdate">2026-12-07</div></button>
+<button class="vcard" data-g="bacc" onclick="lbOpen('UHuxdxeaQtQ')"><div class="vthumb"><img src="../assets/thumbs/UHuxdxeaQtQ.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/UHuxdxeaQtQ/mqdefault.jpg'" alt="" loading="lazy"><div class="vplay"><span>▶</span></div></div><div class="vtitle">كرة بتدور: ليه الخيط بيشدها لجوّه؟ | الدرس 1-10 (1/8) | فيزياء تانية بكالوريا</div><div class="vdate">2026-12-07</div></button>
+<button class="vcard" data-g="bacc" onclick="lbOpen('7l-38dHQsGQ')"><div class="vthumb"><img src="../assets/thumbs/7l-38dHQsGQ.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/7l-38dHQsGQ/mqdefault.jpg'" alt="" loading="lazy"><div class="vplay"><span>▶</span></div></div><div class="vtitle">الماء بيطلع على المماس: حل التمارين | الدرس 1-10 (8/8) | فيزياء تانية بكالوريا</div><div class="vdate">2026-12-07</div></button>
+<button class="vcard" data-g="bacc" onclick="lbOpen('bdDVls0LERU')"><div class="vthumb"><img src="../assets/thumbs/bdDVls0LERU.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/bdDVls0LERU/mqdefault.jpg'" alt="" loading="lazy"><div class="vplay"><span>▶</span></div></div><div class="vtitle">جرّب بنفسك: التردد والعجلة المركزية | الدرس 1-10 (6/8) | فيزياء تانية بكالوريا</div><div class="vdate">2026-12-07</div></button>
+<button class="vcard" data-g="bacc" onclick="lbOpen('RRU4O7r23Lg')"><div class="vthumb"><img src="../assets/thumbs/RRU4O7r23Lg.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/RRU4O7r23Lg/mqdefault.jpg'" alt="" loading="lazy"><div class="vplay"><span>▶</span></div></div><div class="vtitle">السرعة الخطية والتردد والسرعة الزاوية | الدرس 1-10 (3/8) | فيزياء تانية بكالوريا</div><div class="vdate">2026-12-07</div></button></div>
+<script>function vfilter(b){var f=b.getAttribute("data-f");document.querySelectorAll(".chips .chip").forEach(function(x){x.classList.toggle("on",x===b)});document.querySelectorAll(".vcard").forEach(function(c){var g=c.getAttribute("data-g");c.style.display=(f==="all"||g===f||(f!=="all"&&g==="other"&&false))?"":"none"})}</script>
+<a class="bk" href="https://www.youtube.com/channel/UCB-pd4SrFtUG7jpt29gMlKg" target="_blank" rel="noopener">شوف كل الفيديوهات على القناة</a>
+<a class="bk" href="../" style="background:var(--brand2)">← رجوع للمنصة</a>
+</main>
+<div class="lb" id="lb"><div class="lbin"><button class="x" onclick="lbClose()">×</button><div id="lbframe"></div></div></div>
+<script>function lbOpen(id){document.getElementById("lbframe").innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';document.getElementById("lb").style.display="flex";document.body.style.overflow="hidden";return false}
+function lbClose(){document.getElementById("lb").style.display="none";document.getElementById("lbframe").innerHTML="";document.body.style.overflow=""}</script>
+<footer>مستر عبدالله قنديل — هنفهم فيزياء</footer>
+</body></html>

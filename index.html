@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>مستر عبدالله قنديل — فيزياء الثانوية العامة</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1d4e89">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+
+<link rel="stylesheet" href="fonts.css">
+<style>
+:root{--brand:#1d4e89;--brand2:#2f6bb0;--bg:#f4f7fb;--ink:#1b2a41;--tint:#e3ecf7;--accent:#0f7b57}
+body{margin:0;font-family:'Cairo',Tahoma,Arial,sans-serif;font-weight:700;font-size:19px;background:var(--bg);color:var(--ink)}
+header{background:var(--brand);color:#fff;padding:28px 16px;text-align:center}
+header h1{margin:0 0 6px;font-size:32px;font-weight:900}
+header p{margin:0;opacity:.92;line-height:1.5}
+.ph{margin-top:10px;font-size:18px;letter-spacing:.5px;direction:ltr;unicode-bidi:embed}
+.acts{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.pill{background:#ffffff1f;border:1px solid #ffffff55;color:#fff;text-decoration:none;border-radius:999px;padding:7px 14px;font-size:15px;font-weight:900}
+.pill.on{background:#fff;color:var(--brand)}
+main{max-width:760px;margin:0 auto;padding:16px}
+h2{margin:24px 0 10px;font-size:23px;font-weight:900}
+h2.sec{font-size:24px;color:var(--brand);padding:8px 12px;background:var(--tint);border-radius:10px;text-align:center;margin:26px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.grid2{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.c{display:block;background:#fff;border-radius:10px;padding:14px;text-decoration:none;color:var(--brand);font-weight:900;box-shadow:0 1px 4px #0002}
+.c small{display:block;color:#667;font-weight:700;margin-top:4px;font-size:14px}
+.c.big{background:var(--brand);color:#fff}.c.big small{color:#dfe8f5}
+.gsel{display:block;width:100%;box-sizing:border-box;font-family:inherit;font-weight:900;font-size:18px;padding:12px;border:1px solid #b9c8da;border-radius:10px;background:#fff;color:var(--brand);margin-bottom:10px}
+.me{width:130px;height:130px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 2px 8px #0005;margin-bottom:10px;background:#fff3}
+.me.ph-txt{display:flex;align-items:center;justify-content:center;font-family:'Hamdeen Bold',Cairo,sans-serif;font-size:44px;color:#fff;margin:0 auto 10px;background:#ffffff2e}
+.more{margin-top:12px}
+.more summary{cursor:pointer;list-style:none;text-align:center;background:var(--brand);color:#fff;border-radius:10px;padding:12px;font-weight:900}
+.more summary::-webkit-details-marker{display:none}
+.more summary::after{content:" ▾"}.more[open] summary::after{content:" ▴"}
+.gp{position:fixed;inset:0;background:var(--bg);overflow:auto;z-index:9;display:none}
+.gp .in{max-width:760px;margin:0 auto;padding:16px}
+.gp h3{margin:16px 0 8px;font-size:18px;font-weight:900}
+.gp .bk{background:none;border:0;font:inherit;color:var(--brand);font-weight:900;padding:8px 0;cursor:pointer;font-size:18px}
+.gp .c.f{font-size:16px;padding:12px 14px;word-break:break-word}
+.gp .c.f .tt{display:block;margin-bottom:6px}
+.gp .na{color:#99a;font-size:15px;margin:0}
+.rq{display:inline-block;background:var(--tint);color:var(--brand);border-radius:999px;padding:1px 9px;font-size:.78em;font-weight:700}
+.demo{display:inline-block;background:#fff3cd;color:#7a5b00;border:1px solid #e0c26a;border-radius:999px;padding:1px 9px;font-size:.76em;font-weight:700}
+.note{font-size:15px;color:#667;margin:14px 0 8px}
+.note.perm{font-size:16px;color:#7a5b00;background:#fff3cd;border:1px solid #e0c26a;border-radius:8px;padding:10px 12px}
+.btns{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.btns a{flex:1 1 auto;text-align:center;text-decoration:none;background:var(--brand);color:#fff;border-radius:7px;padding:9px 10px;font-size:15px;font-weight:900}
+.btns a.alt{background:var(--accent)}
+.bk{display:block;text-align:center;text-decoration:none;padding:12px;margin-top:18px;font-size:18px;font-weight:900;background:var(--brand);color:#fff;border-radius:8px}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 14px}
+.chip{font-family:inherit;font-weight:900;font-size:15px;padding:8px 16px;border-radius:999px;border:1px solid var(--brand);background:#fff;color:var(--brand);cursor:pointer}
+.chip.on{background:var(--brand);color:#fff}
+.vcard{display:block;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 4px #0002;text-decoration:none;color:var(--ink);cursor:pointer;border:0;padding:0;text-align:start;font-family:inherit;width:100%}
+.vthumb{position:relative;aspect-ratio:16/9;background:var(--tint);display:flex;align-items:center;justify-content:center}
+.vthumb img{width:100%;height:100%;object-fit:cover;display:block}
+.vplay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.vplay span{width:54px;height:54px;border-radius:50%;background:#000000a8;display:flex;align-items:center;justify-content:center;color:#fff;font-size:20px;padding-inline-start:4px}
+.vtitle{padding:10px 12px;font-size:15px;font-weight:900;line-height:1.6;color:var(--brand)}
+.vdate{padding:0 12px 10px;font-size:13px;color:#778}
+.lb{position:fixed;inset:0;background:#000d;display:none;align-items:center;justify-content:center;z-index:20;padding:16px}
+.lb .lbin{width:100%;max-width:760px;position:relative}
+.lb iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:12px;background:#000;display:block}
+.lb .x{position:absolute;top:-42px;inset-inline-end:0;background:none;border:0;color:#fff;font-size:28px;cursor:pointer}
+footer{text-align:center;color:#667;font-size:12px;padding:20px}
+</style></head>
+<body>
+<header><img class="me" src="assets/photo.jpg" alt="مستر عبدالله قنديل"><h1>مستر عبدالله قنديل</h1><p>فيزياء الثانوية العامة<br>قناة «هنفهم فيزياء»</p>
+<div class="acts"><a class="pill on" href="https://wa.me/201019015048" target="_blank" rel="noopener">تواصل مع مستر عبدالله</a><a class="pill" href="https://www.youtube.com/channel/UCB-pd4SrFtUG7jpt29gMlKg" target="_blank" rel="noopener">يوتيوب</a><a class="pill" href="https://www.tiktok.com/@daym519" target="_blank" rel="noopener">تيك توك</a></div></header>
+<main>
+<h2>اختر صفك</h2>
+<select id="gsel" class="gsel" aria-label="اختر صفك"><option value="">اختر صفك</option></select>
+<div id="gl">
+<div class="grid"><a class="c big" href="#" data-g="الصف الثاني الثانوي — بكالوريا" onclick="return gopen(this)">الصف الثاني الثانوي — بكالوريا<small>فيزياء · نظام البكالوريا المصرية</small></a>
+<a class="c big" href="#" data-g="الصف الثالث الثانوي" onclick="return gopen(this)">الصف الثالث الثانوي<small>فيزياء · منهج العام كامل</small></a></div>
+
+</div>
+<script>(function(){var s=document.getElementById("gsel"),as=document.querySelectorAll("#gl a[data-g]");for(var i=0;i<as.length;i++){var o=document.createElement("option");o.value=i;o.textContent=as[i].getAttribute("data-g");s.appendChild(o)}s.onchange=function(){if(s.value==="")return;var a=as[+s.value];s.value="";if(gopen(a)!==false)window.open(a.href,"_blank","noopener")}})()</script>
+
+<h2>مكتبة الفيزياء</h2>
+<div class="grid grid2">
+<a class="c big" href="bank/">بنك الأسئلة<small>أسئلة على كل وحدة بالحل والشرح</small></a>
+<a class="c" href="books/">كتب الوزارة<small>كتاب الفيزياء لكل صف — PDF من الوزارة</small></a>
+<a class="c" href="exams/">نماذج وامتحانات سابقة<small>نماذج استرشادية · امتحانات كل وحدة · شامل</small></a>
+<a class="c" href="videos/">فيديوهات هنفهم فيزياء<small>شرح الفيديوهات من القناة</small></a>
+</div>
+
+<h2>من قناة «هنفهم فيزياء»</h2>
+<div class="vgrid"><button class="vcard" data-g="bacc" onclick="lbOpen('_-890cBD-vs')"><div class="vthumb"><img src="0assets/thumbs/_-890cBD-vs.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/_-890cBD-vs/mqdefault.jpg'" alt="" loading="lazy"><div class="vplay"><span>▶</span></div></div><div class="vtitle">ليه الماء مش بيقع؟ الحركة الدائرية الرأسية | الدرس 1-11 (2/8) | فيزياء تانية بكالوريا</div><div class="vdate">2026-12-08</div></button>
+<button class="vcard" data-g="bacc" onclick="lbOpen('E5qqtAYbmDY')"><div class="vthumb"><img src="1assets/thumbs/E5qqtAYbmDY.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/E5qqtAYbmDY/mqdefault.jpg'" alt="" loading="lazy"><div class="vplay"><span>▶</span></div></div><div class="vtitle">الشد عند القمة وعند القاع: T + mg = mv²/r | الدرس 1-11 (3/8) | فيزياء تانية بكالوريا</div><div class="vdate">2026-12-08</div></button>
+<button class="vcard" data-g="bacc" onclick="lbOpen('H6Scd3Ka1gs')"><div class="vthumb"><img src="2assets/thumbs/H6Scd3Ka1gs.jpg" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/H6Scd3Ka1gs/mqdefault.jpg'" alt="" loading="lazy"><div class="vplay"><span>▶</span></div></div><div class="vtitle">البندول المخروطي: السرعة والزمن الدوري | الدرس 1-11 (7/8) | فيزياء تانية بكالوريا</div><div class="vdate">2026-12-08</div></button></div>
+<a class="bk" href="https://www.youtube.com/channel/UCB-pd4SrFtUG7jpt29gMlKg" target="_blank" rel="noopener">شوف كل الفيديوهات على القناة</a>
+
+<h2>عن المستر</h2>
+<div class="c" style="cursor:default">
+<h3 style="margin:0 0 6px">مستر عبدالله قنديل</h3>
+<small>فيزياء الثانوية العامة · قناة «هنفهم فيزياء»</small>
+<p style="font-size:15px;color:#556;font-weight:700;line-height:1.8;margin:10px 0 0">فيزياء الثانوية العامة خطوة بخطوة: شرح مبسط، مراجعات مرتبة، وامتحانات على كل وحدة — من أول قانون لحد آخر مسألة.</p>
+</div>
+<h2>تواصل</h2>
+<a class="bk" style="margin-top:0" href="https://wa.me/201019015048?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%20%D9%85%D8%B3%D8%AA%D8%B1%20%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D9%84%D9%87" target="_blank" rel="noopener">تواصل مع مستر عبدالله</a>
+</main>
+<div class="gp" id="gp"><div class="in"><button class="bk" onclick="gclose()">← رجوع</button><h2 id="gt"></h2><p class="note">الملفات بالطلب — اضغط على الملف وهو يوصلك من المستر على واتساب.</p><div id="gb"></div></div></div>
+<script>var WA="https://wa.me/201019015048";var GD={"الصف الثاني الثانوي — بكالوريا":{"شرح":[{"t":"شرح — الميكانيكا"},{"t":"شرح — الحركة الاهتزازية والموجات"},{"t":"شرح — الغازات والحرارة"},{"t":"شرح — الكهرباء الساكنة"},{"t":"شرح — التيار الكهربي والدوائر"},{"t":"شرح — المغناطيسية والحث الكهرومغناطيسي"},{"t":"شرح — الطبيعة الكمية للضوء والمادة"}],"مراجعات":[{"t":"مراجعة — الميكانيكا"},{"t":"مراجعة — الحركة الاهتزازية والموجات"},{"t":"مراجعة — الغازات والحرارة"},{"t":"مراجعة — الكهرباء الساكنة"},{"t":"مراجعة — التيار الكهربي والدوائر"},{"t":"مراجعة — المغناطيسية والحث الكهرومغناطيسي"},{"t":"مراجعة — الطبيعة الكمية للضوء والمادة"}],"واجبات":[{"t":"واجب — الميكانيكا"},{"t":"واجب — الحركة الاهتزازية والموجات"},{"t":"واجب — الغازات والحرارة"},{"t":"واجب — الكهرباء الساكنة"},{"t":"واجب — التيار الكهربي والدوائر"},{"t":"واجب — المغناطيسية والحث الكهرومغناطيسي"},{"t":"واجب — الطبيعة الكمية للضوء والمادة"}],"امتحانات":[{"t":"امتحان — الميكانيكا"},{"t":"امتحان — الحركة الاهتزازية والموجات"},{"t":"امتحان — الغازات والحرارة"},{"t":"امتحان — الكهرباء الساكنة"},{"t":"امتحان — التيار الكهربي والدوائر"},{"t":"امتحان — المغناطيسية والحث الكهرومغناطيسي"},{"t":"امتحان — الطبيعة الكمية للضوء والمادة"},{"t":"امتحان شامل — آخر العام"}],"إجابات":[{"t":"إجابة — الميكانيكا"},{"t":"إجابة — الحركة الاهتزازية والموجات"},{"t":"إجابة — الغازات والحرارة"},{"t":"إجابة — الكهرباء الساكنة"},{"t":"إجابة — التيار الكهربي والدوائر"},{"t":"إجابة — المغناطيسية والحث الكهرومغناطيسي"},{"t":"إجابة — الطبيعة الكمية للضوء والمادة"},{"t":"إجابة الامتحان الشامل"}]},"الصف الثالث الثانوي":{"شرح":[{"t":"شرح — الوحدة ١: الكهربية التيارية والكهرومغناطيسية"},{"t":"شرح — ف١: التيار الكهربي وقانون أوم"},{"t":"شرح — ف٢: التأثير المغناطيسي للتيار وأجهزة القياس"},{"t":"شرح — ف٣: الحث الكهرومغناطيسي"},{"t":"شرح — ف٤: دوائر التيار المتردد"},{"t":"شرح — الوحدة ٢: مقدمة في الفيزياء الحديثة"},{"t":"شرح — ف٥: إشعاع الجسم الأسود والتأثير الكهروضوئي"},{"t":"شرح — ف٦: الأطياف الذرية · ف٧: الليزر"},{"t":"شرح — ف٨: أشباه الموصلات والترانزستور"}],"مراجعات":[{"t":"مراجعة — الوحدة ١: الكهربية التيارية والكهرومغناطيسية"},{"t":"مراجعة — ف١: التيار الكهربي وقانون أوم"},{"t":"مراجعة — ف٢: التأثير المغناطيسي للتيار وأجهزة القياس"},{"t":"مراجعة — ف٣: الحث الكهرومغناطيسي"},{"t":"مراجعة — ف٤: دوائر التيار المتردد"},{"t":"مراجعة — الوحدة ٢: مقدمة في الفيزياء الحديثة"},{"t":"مراجعة — ف٥: إشعاع الجسم الأسود والتأثير الكهروضوئي"},{"t":"مراجعة — ف٦: الأطياف الذرية · ف٧: الليزر"},{"t":"مراجعة — ف٨: أشباه الموصلات والترانزستور"}],"واجبات":[{"t":"واجب — الوحدة ١: الكهربية التيارية والكهرومغناطيسية"},{"t":"واجب — ف١: التيار الكهربي وقانون أوم"},{"t":"واجب — ف٢: التأثير المغناطيسي للتيار وأجهزة القياس"},{"t":"واجب — ف٣: الحث الكهرومغناطيسي"},{"t":"واجب — ف٤: دوائر التيار المتردد"},{"t":"واجب — الوحدة ٢: مقدمة في الفيزياء الحديثة"},{"t":"واجب — ف٥: إشعاع الجسم الأسود والتأثير الكهروضوئي"},{"t":"واجب — ف٦: الأطياف الذرية · ف٧: الليزر"},{"t":"واجب — ف٨: أشباه الموصلات والترانزستور"}],"امتحانات":[{"t":"امتحان — الوحدة ١: الكهربية التيارية والكهرومغناطيسية"},{"t":"امتحان — ف١: التيار الكهربي وقانون أوم"},{"t":"امتحان — ف٢: التأثير المغناطيسي للتيار وأجهزة القياس"},{"t":"امتحان — ف٣: الحث الكهرومغناطيسي"},{"t":"امتحان — ف٤: دوائر التيار المتردد"},{"t":"امتحان — الوحدة ٢: مقدمة في الفيزياء الحديثة"},{"t":"امتحان — ف٥: إشعاع الجسم الأسود والتأثير الكهروضوئي"},{"t":"امتحان — ف٦: الأطياف الذرية · ف٧: الليزر"},{"t":"امتحان — ف٨: أشباه الموصلات والترانزستور"},{"t":"امتحان شامل — آخر العام"}],"إجابات":[{"t":"إجابة — الوحدة ١: الكهربية التيارية والكهرومغناطيسية"},{"t":"إجابة — ف١: التيار الكهربي وقانون أوم"},{"t":"إجابة — ف٢: التأثير المغناطيسي للتيار وأجهزة القياس"},{"t":"إجابة — ف٣: الحث الكهرومغناطيسي"},{"t":"إجابة — ف٤: دوائر التيار المتردد"},{"t":"إجابة — الوحدة ٢: مقدمة في الفيزياء الحديثة"},{"t":"إجابة — ف٥: إشعاع الجسم الأسود والتأثير الكهروضوئي"},{"t":"إجابة — ف٦: الأطياف الذرية · ف٧: الليزر"},{"t":"إجابة — ف٨: أشباه الموصلات والترانزستور"},{"t":"إجابة الامتحان الشامل"}]}};
+function gesc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function gopen(a){var d=GD[a.getAttribute("data-g")];if(!d)return true;document.getElementById("gt").textContent=a.getAttribute("data-g");var h="";Object.keys(d).forEach(function(k){h+="<h3>"+gesc(k)+"</h3>";var f=d[k];if(!f.length){h+='<p class="na">لا توجد ملفات بعد</p>';return}h+='<div class="grid">';f.forEach(function(x){var o=(typeof x==="string")?{t:x}:x;var tag=o.u?"":'<span class="demo">نموذج</span>';var href=o.u||(WA?WA+"?text="+encodeURIComponent("السلام عليكم مستر عبدالله، عايز ملف: "+o.t):"#");h+='<a class="c f" href="'+href+'" target="_blank" rel="noopener"><span class="tt">'+gesc(o.t)+(o.x?' ('+gesc(o.x)+')':'')+'</span>'+tag+'<b class="rq">اطلب الملف</b></a>'});h+="</div>"});document.getElementById("gb").innerHTML=h;var p=document.getElementById("gp");p.style.display="block";p.scrollTop=0;document.body.style.overflow="hidden";return false}
+function gclose(){document.getElementById("gp").style.display="none";document.body.style.overflow=""}
+(function(){if(location.hash.indexOf("#g=")!==0)return;var n=decodeURIComponent(location.hash.slice(3));var a=document.querySelector('#gl a[data-g="'+n+'"]');if(a)gopen(a)})()</script>
+<div class="lb" id="lb"><div class="lbin"><button class="x" onclick="lbClose()">×</button><div id="lbframe"></div></div></div>
+<script>function lbOpen(id){document.getElementById("lbframe").innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';document.getElementById("lb").style.display="flex";document.body.style.overflow="hidden";return false}
+function lbClose(){document.getElementById("lb").style.display="none";document.getElementById("lbframe").innerHTML="";document.body.style.overflow=""}</script>
+<footer>مستر عبدالله قنديل — هنفهم فيزياء</footer>
+<script>if("serviceWorker"in navigator)window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})})</script>
+</body></html>

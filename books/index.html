@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>كتب الوزارة | مستر عبدالله قنديل</title>
+<link rel="manifest" href="../manifest.json">
+<meta name="theme-color" content="#1d4e89">
+<link rel="apple-touch-icon" href="../icons/icon-192.png">
+
+<link rel="stylesheet" href="../fonts.css">
+<style>
+:root{--brand:#1d4e89;--brand2:#2f6bb0;--bg:#f4f7fb;--ink:#1b2a41;--tint:#e3ecf7;--accent:#0f7b57}
+body{margin:0;font-family:'Cairo',Tahoma,Arial,sans-serif;font-weight:700;font-size:19px;background:var(--bg);color:var(--ink)}
+header{background:var(--brand);color:#fff;padding:28px 16px;text-align:center}
+header h1{margin:0 0 6px;font-size:32px;font-weight:900}
+header p{margin:0;opacity:.92;line-height:1.5}
+.ph{margin-top:10px;font-size:18px;letter-spacing:.5px;direction:ltr;unicode-bidi:embed}
+.acts{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+.pill{background:#ffffff1f;border:1px solid #ffffff55;color:#fff;text-decoration:none;border-radius:999px;padding:7px 14px;font-size:15px;font-weight:900}
+.pill.on{background:#fff;color:var(--brand)}
+main{max-width:760px;margin:0 auto;padding:16px}
+h2{margin:24px 0 10px;font-size:23px;font-weight:900}
+h2.sec{font-size:24px;color:var(--brand);padding:8px 12px;background:var(--tint);border-radius:10px;text-align:center;margin:26px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
+.grid2{grid-template-columns:repeat(auto-fill,minmax(280px,1fr))}
+.c{display:block;background:#fff;border-radius:10px;padding:14px;text-decoration:none;color:var(--brand);font-weight:900;box-shadow:0 1px 4px #0002}
+.c small{display:block;color:#667;font-weight:700;margin-top:4px;font-size:14px}
+.c.big{background:var(--brand);color:#fff}.c.big small{color:#dfe8f5}
+.gsel{display:block;width:100%;box-sizing:border-box;font-family:inherit;font-weight:900;font-size:18px;padding:12px;border:1px solid #b9c8da;border-radius:10px;background:#fff;color:var(--brand);margin-bottom:10px}
+.me{width:130px;height:130px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 2px 8px #0005;margin-bottom:10px;background:#fff3}
+.me.ph-txt{display:flex;align-items:center;justify-content:center;font-family:'Hamdeen Bold',Cairo,sans-serif;font-size:44px;color:#fff;margin:0 auto 10px;background:#ffffff2e}
+.more{margin-top:12px}
+.more summary{cursor:pointer;list-style:none;text-align:center;background:var(--brand);color:#fff;border-radius:10px;padding:12px;font-weight:900}
+.more summary::-webkit-details-marker{display:none}
+.more summary::after{content:" ▾"}.more[open] summary::after{content:" ▴"}
+.gp{position:fixed;inset:0;background:var(--bg);overflow:auto;z-index:9;display:none}
+.gp .in{max-width:760px;margin:0 auto;padding:16px}
+.gp h3{margin:16px 0 8px;font-size:18px;font-weight:900}
+.gp .bk{background:none;border:0;font:inherit;color:var(--brand);font-weight:900;padding:8px 0;cursor:pointer;font-size:18px}
+.gp .c.f{font-size:16px;padding:12px 14px;word-break:break-word}
+.gp .c.f .tt{display:block;margin-bottom:6px}
+.gp .na{color:#99a;font-size:15px;margin:0}
+.rq{display:inline-block;background:var(--tint);color:var(--brand);border-radius:999px;padding:1px 9px;font-size:.78em;font-weight:700}
+.demo{display:inline-block;background:#fff3cd;color:#7a5b00;border:1px solid #e0c26a;border-radius:999px;padding:1px 9px;font-size:.76em;font-weight:700}
+.note{font-size:15px;color:#667;margin:14px 0 8px}
+.note.perm{font-size:16px;color:#7a5b00;background:#fff3cd;border:1px solid #e0c26a;border-radius:8px;padding:10px 12px}
+.btns{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.btns a{flex:1 1 auto;text-align:center;text-decoration:none;background:var(--brand);color:#fff;border-radius:7px;padding:9px 10px;font-size:15px;font-weight:900}
+.btns a.alt{background:var(--accent)}
+.bk{display:block;text-align:center;text-decoration:none;padding:12px;margin-top:18px;font-size:18px;font-weight:900;background:var(--brand);color:#fff;border-radius:8px}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 14px}
+.chip{font-family:inherit;font-weight:900;font-size:15px;padding:8px 16px;border-radius:999px;border:1px solid var(--brand);background:#fff;color:var(--brand);cursor:pointer}
+.chip.on{background:var(--brand);color:#fff}
+.vcard{display:block;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 4px #0002;text-decoration:none;color:var(--ink);cursor:pointer;border:0;padding:0;text-align:start;font-family:inherit;width:100%}
+.vthumb{position:relative;aspect-ratio:16/9;background:var(--tint);display:flex;align-items:center;justify-content:center}
+.vthumb img{width:100%;height:100%;object-fit:cover;display:block}
+.vplay{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+.vplay span{width:54px;height:54px;border-radius:50%;background:#000000a8;display:flex;align-items:center;justify-content:center;color:#fff;font-size:20px;padding-inline-start:4px}
+.vtitle{padding:10px 12px;font-size:15px;font-weight:900;line-height:1.6;color:var(--brand)}
+.vdate{padding:0 12px 10px;font-size:13px;color:#778}
+.lb{position:fixed;inset:0;background:#000d;display:none;align-items:center;justify-content:center;z-index:20;padding:16px}
+.lb .lbin{width:100%;max-width:760px;position:relative}
+.lb iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:12px;background:#000;display:block}
+.lb .x{position:absolute;top:-42px;inset-inline-end:0;background:none;border:0;color:#fff;font-size:28px;cursor:pointer}
+footer{text-align:center;color:#667;font-size:12px;padding:20px}
+</style></head>
+<body>
+<header><h1>كتب الوزارة</h1><p>كتاب الفيزياء الرسمي — ٢٠٢٦ / ٢٠٢٧</p></header>
+<main>
+<p class="note perm">كتب الوزارة منشورة على موقع الوزارة نفسه، فبتفتح لأي حد معاه اللينك. ملفات المستر لوحده هي اللي بالطلب.</p>
+<h2 class="sec">الصف الثاني الثانوي — بكالوريا</h2>
+<div class="grid"><div class="c"><h3 style="margin:0 0 8px;font-size:18px">كتاب الفيزياء — الجزء الأول</h3><div class="btns"><a href="https://egyptianbaccalaureate.blob.core.windows.net/egyptianbaccalaureate/Physics-Ar-EB-part1.pdf" target="_blank" rel="noopener">PDF</a></div></div><div class="c"><h3 style="margin:0 0 8px;font-size:18px">كتاب الفيزياء — الجزء الثاني</h3><div class="btns"><a href="https://egyptianbaccalaureate.blob.core.windows.net/egyptianbaccalaureate/Physics-Ar-EB-part2.pdf" target="_blank" rel="noopener">PDF</a></div></div></div>
+
+<h2 class="sec">الصف الثالث الثانوي</h2>
+<div class="grid"><div class="c"><h3 style="margin:0 0 8px;font-size:18px">كتاب الفيزياء — النسخة العربية</h3><div class="btns"><a href="https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Physics_Arabic_Sec3.pdf" target="_blank" rel="noopener">PDF</a></div></div><div class="c"><h3 style="margin:0 0 8px;font-size:18px">كتاب الفيزياء — English</h3><div class="btns"><a href="https://elearnningcontent.blob.core.windows.net/elearnningcontent/2026_2027/Secondry/Secondry3/Term1/StudentBook/Physics_English_Sec3.pdf" target="_blank" rel="noopener">PDF</a></div></div></div>
+
+<a class="bk" href="../">← رجوع للمنصة</a>
+</main>
+<footer>مستر عبدالله قنديل — هنفهم فيزياء</footer>
+</body></html>
